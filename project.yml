@@ -1,0 +1,36 @@
+name: Sajda
+options:
+  bundleIdPrefix: uz.sajda
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Sajda:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sajda
+        excludes:
+          - Data
+      - path: Sajda/Data
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uz.sajda.ios
+        PRODUCT_NAME: Sajda
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
+    info:
+      path: Sajda/Info.plist
+      properties:
+        CFBundleDisplayName: Sajda
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSLocationWhenInUseUsageDescription: "Namoz vaqtlari va qibla uchun joylashuv kerak / Местоположение нужно для времени намаза и киблы"
